@@ -1,4 +1,4 @@
-# ARENA
+# TRACE
 
 ## Usage
 
@@ -7,8 +7,8 @@ We recommend using a clean Conda environment. Our experiments were conducted wit
 ### Create Conda Environment
 
 ```bash
-conda create -n ARENA python=3.11
-conda activate ARENA
+conda create -n TRACE python=3.11
+conda activate TRACE
 ```
 
 ### Install Dependencies
